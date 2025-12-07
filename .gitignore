@@ -1,0 +1,14 @@
+
+*.o
+lab09-*
+!lab09-*.asm
+
+*.lst
+*.tmp
+*.swp
+
+/temp/
+/tmp/
+
+*.out
+a.out
